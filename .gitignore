@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.py[cod]
+*.safetensors
+*.bin
+*.npz
+*.zip
+*.wav
+.venv/
+.cache/
+.env
